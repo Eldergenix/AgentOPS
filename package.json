@@ -1,0 +1,17 @@
+{
+  "name": "@eldergenix/agentops",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Deterministic, observable agent runtime infrastructure.",
+  "author": "Eldergenix",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --project tsconfig.json",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
